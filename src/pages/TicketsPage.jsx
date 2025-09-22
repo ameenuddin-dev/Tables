@@ -2,7 +2,7 @@ import { useState } from 'react';
 import DataTable from '../components/DataTable';
 import TicketModal from '../components/TicketModal';
 
-function TicketsPage() {
+const TicketsPage = () => {
   const [selectedTicket, setSelectedTicket] = useState(null);
 
   return (
@@ -22,6 +22,6 @@ function TicketsPage() {
       )}
     </div>
   );
-}
+};
 
 export default TicketsPage;

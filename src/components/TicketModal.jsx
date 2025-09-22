@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-function TicketModal({ ticket, onClose }) {
+const TicketModal = ({ ticket, onClose }) => {
   const [subTasks, setSubTasks] = useState([]);
   const [newTask, setNewTask] = useState('');
 
@@ -15,7 +15,6 @@ function TicketModal({ ticket, onClose }) {
       <div className="bg-white rounded-lg shadow-lg p-6 w-3/4 max-h-[80vh] overflow-y-auto">
         <h2 className="text-xl font-bold mb-4">Ticket Details</h2>
 
-      
         <div className="grid grid-cols-2 gap-4 bg-gray-100 p-4 rounded mb-4">
           {Object.entries(ticket).map(([key, value]) => (
             <div key={key}>
@@ -62,6 +61,6 @@ function TicketModal({ ticket, onClose }) {
       </div>
     </div>
   );
-}
+};
 
 export default TicketModal;

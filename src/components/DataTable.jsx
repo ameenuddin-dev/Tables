@@ -2,8 +2,7 @@ import { useQuery } from '@tanstack/react-query';
 import axios from 'axios';
 import { useState, useMemo } from 'react';
 
-function DataTable({ url, onRowClick }) {
-  // Fetch data using React Query
+const DataTable = ({ url, onRowClick }) => {
   const {
     data = [],
     isLoading,
@@ -156,6 +155,6 @@ function DataTable({ url, onRowClick }) {
       </div>
     </div>
   );
-}
+};
 
 export default DataTable;

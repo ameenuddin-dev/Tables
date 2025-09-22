@@ -1,7 +1,7 @@
 import { Routes, Route, Link } from 'react-router-dom';
 import TicketsPage from './pages/TicketsPage';
 
-function App() {
+const App = () => {
   return (
     <div className="min-h-screen bg-gray-100">
       <nav className="bg-blue-600 text-white p-4 flex justify-between items-center">
@@ -17,6 +17,6 @@ function App() {
       </main>
     </div>
   );
-}
+};
 
 export default App;
